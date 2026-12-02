@@ -1,17 +1,13 @@
-package main 
+package main
 
 import (
-	"fmt"
+	"log"
 	"net/http"
 )
 
-
-
-func main(){
-  
-
-	fmt.Println("server started ")
-
-
-	http.ListenAndServe(":8080", nil)
+func main() {
+	log.Println("server started on :8080")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatalf("server failed: %v", err)
+	}
 }
