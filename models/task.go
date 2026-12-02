@@ -1,11 +1,8 @@
-package models 
+package models
 
 type Task struct {
-	ID			String  `json: "id"`
-	Title       String  `json : "title"`
-	Description  String `json: "description"`
-	Status   String  `json: "status"`
-
+	ID          int    `json:"id"`
+	Title       string `json:"title"`
+	Description string `json:"description"`
+	Status      string `json:"status"`
 }
-
-
